@@ -1,5 +1,7 @@
 # Wrap a C library with lmcode-cpp
 
+Documentation: [Quick reference](https://www.lmctl.com/tools/lmcode-c-sample/) | [LLM skill](https://www.lmctl.com/tools/lmcode-c-sample/skill.html) | [Guide](https://www.lmctl.com/tools/lmcode-c-sample/guide.html) | [Reference](https://www.lmctl.com/tools/lmcode-c-sample/reference.html)
+
 This sample keeps the shop library in C11 and embeds lmcode with a small C++17
 app. Start with [domain.h](src/domain.h) and [domain.c](src/domain.c): they know
 nothing about the VM. [bindings.cpp](src/bindings.cpp) converts SDK values and
