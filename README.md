@@ -141,7 +141,7 @@ lmscript test.lms
 Both executables run `.lms` files; `lmctl` also accepts a URL ending in `.lms`.
 These repository tests require the checkout and run from its root because they
 use the pinned corpus and native sources. `./test.sh` is a convenience wrapper.
-CI uses `lmscript --no-preflight test.lms` to execute the tests once.
+CI runs `lmscript test.lms`, which checks statically and then executes the tests once.
 
 The suite, protocol checks, signature coverage, compiler reproduction and
 negative controls are orchestrated by `.lms` files in `sample-suite/`. A small
@@ -151,7 +151,7 @@ build-time schema embedding, not test orchestration.
 
 ## Text templates
 
-[examples/text-template.lms](examples/text-template.lms) renders ordinary text from a nested context with indexed lists, loops and boolean conditions. The standard `template_render(string, Json) -> string` function performs one pass; inserted values stay literal. Run it with `lmscript --no-preflight examples/text-template.lms "$PWD/build/lmcode-c-sample"`; the script constructs and executes its program.
+[examples/text-template.lms](examples/text-template.lms) renders ordinary text from a nested context with indexed lists, loops and boolean conditions. The standard `template_render(string, Json) -> string` function performs one pass; inserted values stay literal. Run it with `lmscript examples/text-template.lms "$PWD/build/lmcode-c-sample"`; the script constructs and executes its program.
 
 The lmscript-driven suite runs 123 cases, including template success/error cases. See the [portable template contract](https://github.com/lmctl-ai/lmcode-cpp/blob/main/std/template.md).
 
