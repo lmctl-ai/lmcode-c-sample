@@ -2,6 +2,13 @@
 
 lmcode-c-sample is a runnable sample showing how to embed lmcode in a host: a C11 shop library embedded through a small C++17 app. It is a teaching sample, not a general interpreter.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmcode-c-sample
+depends_on: lmctl-ai/lmcode-cpp
+```
+
 ## Start here
 
 Read [durable-memory/index.md](durable-memory/index.md) first, then README.md. Source files to read: src/domain.h, src/domain.c (C11 domain), src/bindings.cpp (SDK bindings), src/main.cpp (CLI). The portable contract is sample-suite/CONTRACT.md.
